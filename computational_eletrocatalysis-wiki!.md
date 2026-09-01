@@ -3,16 +3,14 @@ Welcome to the computational_eletrocatalysis wiki!
 Computational electrocatalysis is a subfield of computational chemistry and computational electrochemistry that applies first-principles atomic modeling to understand, predict, and engineer chemical reactions occurring at electrified solid-liquid interfaces. It serves as a vital companion to experimental chemistry for developing sustainable energy technologies, including fuel cells, water splitting (electrolysis), and carbon dioxide reduction.
 
 Platinum Catalyst Platinum single-site catalysts (SSCs) are a promising technology for the production of hydrogen from clean energy sources. They have high activity and maximal platinum-atom utilization. However, the bonding environment of platinum during operation is poorly understood.
-<img width="1600" height="1600" alt="Pt_11_10_10" src="https://github.com/user-attachments/assets/1b84354e-7925-49b0-a4b5-498f3a01a641" />
+<img width="800" height="800" alt="Pt_11_10_10" src="https://github.com/user-attachments/assets/1b84354e-7925-49b0-a4b5-498f3a01a641" />
 
 #An electrocatalyst is a catalyst that participates in electrochemical reactions. Electrocatalysts are a specific form of catalysts that function at electrode surfaces or, most commonly, may be the electrode surface itself. An electrocatalyst can be heterogeneous such as a platinized electrode. Homogeneous electrocatalysts, which are soluble, assist in transferring electrons between the electrode and reactants, and/or facilitate an intermediate chemical transformation described by an overall half reaction. Major challenges in electrocatalysts focus on fuel cells.
-
-
 
 #Background and theory
 An electrocatalyst lowers the activation energy required for an electrochemical reaction. Some electrocatalysts change the potential at which oxidation and reduction processes occur. In other cases, an electrocatalyst can impart selectivity by favoring specific chemical interaction at an electrode surface. Given that electrochemical reactions occur when electrons are passed from one chemical species to another, favorable interactions at an electrode surface increase the likelihood of electrochemical transformations occurring, thus reducing the potential required to achieve these transformations.
 
-Electrocatalysts can be evaluated according to activity, stability, and selectivity. The activity of electrocatalysts can be assessed quantitatively by the current density is generated, and therefore how fast a reaction is taking place, for a given applied potential. This relationship is described with the Tafel equation. In assessing the stability of electrocatalysts, the a key parameter is turnover number (TON). The selectivity of electrocatalysts refers to the product distribution.[5] Selectivity can be quantitatively assessed through a selectivity coefficient, which compares the response of the material to the desired analyte or substrate with the response to other interferents.
+Electrocatalysts can be evaluated according to activity, stability, and selectivity. The activity of electrocatalysts can be assessed quantitatively by the current density is generated, and therefore how fast a reaction is taking place, for a given applied potential. This relationship is described with the Tafel equation. In assessing the stability of electrocatalysts, the a key parameter is turnover number (TON). The selectivity of electrocatalysts refers to the product distribution. Selectivity can be quantitatively assessed through a selectivity coefficient, which compares the response of the material to the desired analyte or substrate with the response to other interferents.
 
 In many electrochemical systems, including galvanic cells, fuel cells and various forms of electrolytic cells, a drawback is that they can suffer from high activation barriers. The energy diverted to overcome these activation barriers is transformed into heat. In most exothermic combustion reactions this heat would simply propagate the reaction catalytically. In a redox reaction, this heat is a useless byproduct lost to the system. The extra energy required to overcome kinetic barriers is usually described in terms of low faradaic efficiency and high overpotentials. In these systems, each of the two electrodes and its associated half-cell would require its own specialized electrocatalyst.
 
@@ -21,10 +19,10 @@ Half-reactions involving multiple steps, multiple electron transfers, and the ev
 
 Types of electrocatalyst materials, including homogeneous and heterogeneous electrocatalysts.
 Homogeneous electrocatalysts
-A homogeneous electrocatalyst is one that is present in the same phase of matter as the reactants, for example, a water-soluble coordination complex catalyzing an electrochemical conversion in solution.[10][11] This technology is not practiced commercially, but is of research interest.
+A homogeneous electrocatalyst is one that is present in the same phase of matter as the reactants, for example, a water-soluble coordination complex catalyzing an electrochemical conversion in solution. This technology is not practiced commercially, but is of research interest.
 
 Synthetic coordination complexes
 Many coordination complexes catalyze electrochemical reactions, although few have achieved commercial success. Well investigated processes include the hydrogen evolution reaction.
 
-Electrification of catalytic processes
+#Electrification of catalytic processes
 There is much interest in replacing traditional chemical catalysis with electrocatalysis. In such a scheme electrons supplied by an electrode are reagents. The topic is a theme within the area of green energy, because the electrons can be sourced from renewable resources. Several conversions that use hydrogen gas could be transformed into electrochemical processes that use protons. This technology remains economically noncompetitive.
